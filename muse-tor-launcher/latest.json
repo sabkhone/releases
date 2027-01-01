@@ -1,6 +1,6 @@
 {
-  "version": "1.4.0",
-  "downloadUrl": "https://github.com/sabkhone/releases/releases/download/muse-tor-launcher-v1.4.0/MuseTorLauncher-1.4.0.zip",
-  "sha256": "227a6785856af109a7c348dfaa65a812ae19b89c1b9c1c1b2804407e439d6dbe",
-  "notes": "نسخه‌ی ۱٫۴٫۰: اگر اتصال مستقیم Tor گیر کند (مثلاً روی ۵۰٪)، لانچر خودکار سراغ پل‌های پیش‌فرض obfs4 و بعد snowflake و meek می‌رود؛ بدون نیاز به ویرایش دستی config.json. موتور Tor رسمی 16.0.4 داخل زیپ است و هش SHA-256 قبل از نصب آپدیت بررسی می‌شود."
+  "version": "1.5.0",
+  "downloadUrl": "https://github.com/sabkhone/releases/releases/download/muse-tor-launcher-v1.5.0/MuseTorLauncher-1.5.0.zip",
+  "sha256": "199fc8331429ed6481d5816d33e4e04f85666b1d61483c55a8d516341af9979b",
+  "notes": "نسخه‌ی ۱٫۵٫۰ با صفحه‌ی ورود گرافیکی مثل لانچر Muse Chrome: دکمه‌ی اتصال، انتخاب نحوه‌ی اتصال، نوار پیشرفت با درصد وسط آن، وضعیت، باز کردن Muse و گزارش اتصال. سقوط خودکار از اتصال مستقیم گیرکرده به پل‌های obfs4 و snowflake/meek سر جایش است؛ موتور Tor رسمی 16.0.4 داخل زیپ و هش SHA-256 قبل از نصب آپدیت بررسی می‌شود."
 }
