@@ -1,6 +1,6 @@
 {
   "version": "1.3.0",
-  "downloadUrl": "https://drive.google.com/uc?export=download&id=1fbrFJ_x-OaFTCNFLlkGpxPEPI42PfnIZ",
-  "sha256": "2bf2c5e4616c11ff039e98979b3b4c81d6e98dbef6f58e0c0cfd15c014b58da8",
-  "notes": "نسخه‌ی ۱.۳.۰: بعد از اتصال Tor، هر بار به‌روزرسانی اپ رسمی Muse از مایکروسافت استور بررسی و اعلام می‌شود و فقط با تأیید کاربر نصب می‌شود (دانلود استور از Tor رد نمی‌شود). آپدیت خودکار لانچر از ریپوی پابلیک sabkhone/releases، بدون توکن؛ هش SHA-256 قبل از نصب بررسی می‌شود."
+  "downloadUrl": "https://github.com/sabkhone/releases/releases/download/muse-tor-launcher-v1.3.0/MuseTorLauncher-1.3.0.zip",
+  "sha256": "bcf16c467393580261ec2167765163104442bb202f6f3d81854d8a12f57308d2",
+  "notes": "نسخه‌ی ۱٫۳٫۰ با موتور Tor رسمی داخل زیپ (Tor Expert Bundle 16.0.4)؛ دانلود از گیت‌هاب، بدون نیاز به ورود. بررسی به‌روزرسانی اپ رسمی Muse از استور و آپدیت خودکار لانچر با بررسی هش SHA-256."
 }
