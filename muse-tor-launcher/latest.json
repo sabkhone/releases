@@ -1,6 +1,6 @@
 {
-  "version": "1.7.0",
-  "downloadUrl": "https://github.com/sabkhone/releases/releases/download/muse-tor-launcher-v1.7.0/MuseTorLauncher-1.7.0.zip",
-  "sha256": "1424d52ab22bfc30b0353478315172106bc1fd1feaae30e850a88d9256a5ba76",
-  "notes": "نسخه‌ی ۱٫۷٫۰: مدیریت پورت‌ها (SOCKS) در پنجره‌ی لانچر — دیدن پورت فعلی Tor، حالت خودکار (پیش‌فرض، مثل قبل) یا دستی با پورت ثابت ۱۰۲۴ تا ۶۵۵۳۵، بررسی تداخل با اسم و PID برنامه‌ی اشغال‌کننده، پیشنهاد پورت آزاد، و اعمال با راه‌اندازی مجدد Tor. تنظیم در config.json ذخیره و در آپدیت حفظ می‌شود؛ موتور Tor رسمی 16.0.4 داخل زیپ است."
+  "version": "1.8.0",
+  "downloadUrl": "https://github.com/sabkhone/releases/releases/download/muse-tor-launcher-v1.8.0/MuseTorLauncher-1.8.0.zip",
+  "sha256": "d6942178292c49107aa9bf63aa199ee785d54937725420cd0e0b3bd26f3fea22",
+  "notes": "نسخه‌ی ۱٫۸٫۰: اصلاح باز نشدن Muse رسمی از WindowsApps (Access is denied) با فعال‌سازی رسمی shell:AppsFolder و بررسی دیده‌شدن پردازش؛ متغیر پروکسی WebView2 موقتاً متغیر کاربر می‌شود و بعد از قطع Tor برگردانده می‌شود؛ متن فارسی کنسول با کدپیج 65001، خروجی UTF-8 و فونت دارای گلیف فارسی. موتور Tor رسمی 16.0.4 داخل زیپ است."
 }
