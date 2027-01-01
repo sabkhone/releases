@@ -1,6 +1,6 @@
 {
-  "version": "1.1.0",
-  "downloadUrl": "https://github.com/sabkhone/releases/releases/download/muse-chrome-v1.1.0/MuseChrome-win32-x64.zip",
-  "sha256": "ac7b8fa7af44c0f117e3dff63294367f11182a512fe48efc63bd2ced663998b7",
-  "notes": "نسخه‌ی ۱٫۱٫۰ با موتور Tor رسمی داخل برنامه (Tor Expert Bundle 16.0.4)؛ دانلود از گیت‌هاب، بدون نیاز به ورود. پنل سیستم محلی و به‌روزرسانی خودکار با بررسی هش SHA-256."
+  "version": "1.2.0",
+  "downloadUrl": "https://drive.google.com/uc?export=download&id=1wLEiDpz3NIiSHxqdARovuGzs6xpcVDdM",
+  "sha256": "18eed8a5d6a30a3d4102a518f808c596c293eb532311b36f03240c8487107b5c",
+  "notes": "نوار وضعیت پایین پنجره با وضعیت Tor و آی‌پی خروجی، دکمه بازگشت به تنظیمات، بررسی خودکار IP و گزارش خطا."
 }
