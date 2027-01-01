@@ -1,6 +1,6 @@
 {
-  "version": "1.2.0",
-  "downloadUrl": "https://drive.google.com/uc?export=download&id=1wLEiDpz3NIiSHxqdARovuGzs6xpcVDdM",
-  "sha256": "18eed8a5d6a30a3d4102a518f808c596c293eb532311b36f03240c8487107b5c",
-  "notes": "نوار وضعیت پایین پنجره با وضعیت Tor و آی‌پی خروجی، دکمه بازگشت به تنظیمات، بررسی خودکار IP و گزارش خطا."
+  "version": "1.3.0",
+  "downloadUrl": "https://github.com/sabkhone/releases/releases/download/muse-chrome-v1.3.0/MuseChrome-1.3.0-win32-x64.zip",
+  "sha256": "cd8e74058a2e8769501023de3524b6013e8143cacb72de38db77dce486daf6d7",
+  "notes": "بستن نمونه‌ی قبلی هنگام شروع، گزینه‌ی «به‌روزرسانی» در منوی تری، و دکمه‌های بازگشت/جلو در نوار وضعیت. داده‌ها و لاگین حفظ می‌شوند."
 }
