@@ -1,6 +1,6 @@
 {
-  "version": "1.9.0",
-  "downloadUrl": "https://github.com/sabkhone/releases/releases/download/muse-tor-launcher-v1.9.0/MuseTorLauncher-1.9.0.zip",
-  "sha256": "af333d8ab5f7158c89b0bf6e33ab650c573c2b5a79a6eaa787e7c6046ee05085",
-  "notes": "نسخه‌ی ۱٫۹٫۰: اصلاح خطای قفل‌شدن tor.log توسط Tor قبلی؛ لاگ یکتا برای هر اجرا و هر روش در پوشه‌ی لاگ کاربر، بستن Tor قبلی لانچر هنگام شروع، خواندن مشترک لاگ، تلاش دوباره با نام تازه اگر لاگ قفل باشد و پاک‌سازی لاگ‌های قدیمی. موتور Tor رسمی 16.0.4 داخل زیپ است."
+  "version": "1.10.0",
+  "downloadUrl": "https://github.com/sabkhone/releases/releases/download/muse-tor-launcher-v1.10.0/MuseTorLauncher-1.10.0.zip",
+  "sha256": "449c4a3319d2b957c76c4cf9c54d514776a9d9fc252a679d464c99194bb3a7fd",
+  "notes": "نسخه‌ی ۱٫۱۰٫۰: اصلاح فایل استاپ — بستن همه‌ی نمونه‌های لانچر گرافیکی و کنسولی از هر پوشه و نسخه، درخت پردازش Tor و lyrebird، Tor باقی‌مانده از پوشه‌های لانچر، حذف فایل وضعیت، برگرداندن متغیر پروکسی WebView2 و گزارش فارسی با PID. موتور Tor رسمی 16.0.4 داخل زیپ است."
 }
