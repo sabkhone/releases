@@ -1,6 +1,6 @@
 {
-  "version": "1.4.1",
-  "downloadUrl": "https://github.com/sabkhone/releases/releases/download/muse-chrome-v1.4.1/MuseChrome-1.4.1-win32-x64.zip",
-  "sha256": "e4c773ce7859879a99fc77e58ec9c758ec8864f9685725b739c8924b9de0495d",
-  "notes": "نوار وضعیت: دکمه بازگشت/جلو، وضعیت اتصال، پرچم و آی‌پی خروجی، پینگ سرور متا (muse.ai) از همین اتصال هر ۱۲ ثانیه، و تأخیر سیستم + CPU با جمع‌بندی «شبکه کند است / سیستم کند است». داده‌ها و لاگین حفظ می‌شوند."
+  "version": "1.5.0",
+  "downloadUrl": "https://github.com/sabkhone/releases/releases/download/muse-chrome-v1.5.0/MuseChrome-1.5.0-win32-x64.zip",
+  "sha256": "a3c3f0555ebc9e62eb86225bea7565321b7db3d6913716fc653bb96c5a340a4b",
+  "notes": "نسخه‌ی ۱٫۵٫۰: مدیریت پورت‌ها (SOCKS) در صفحه‌ی شروع — دیدن پورت فعلی Tor، حالت خودکار (پیش‌فرض، مثل قبل) یا دستی با پورت ثابت ۱۰۲۴ تا ۶۵۵۳۵، بررسی تداخل با اسم و PID برنامه‌ی اشغال‌کننده، پیشنهاد پورت آزاد، و اعمال با راه‌اندازی مجدد Tor. تنظیم ذخیره می‌شود و داده‌ها و لاگین حفظ می‌شوند."
 }
