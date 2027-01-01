@@ -1,6 +1,6 @@
 {
-  "version": "1.2.0",
-  "downloadUrl": "https://drive.google.com/uc?export=download&id=1bo4lnjz8E5sd54IeFgLuS74BZnh5oO_i",
-  "sha256": "c4eea2e4966596e5e2407700fe2c260e93fa93bfbeb58c13db7e7bf11355f338",
-  "notes": "آپدیت خودکار از ریپوی پابلیک sabkhone/releases، بدون توکن؛ هش SHA-256 قبل از نصب بررسی می‌شود."
+  "version": "1.3.0",
+  "downloadUrl": "https://drive.google.com/uc?export=download&id=1fbrFJ_x-OaFTCNFLlkGpxPEPI42PfnIZ",
+  "sha256": "2bf2c5e4616c11ff039e98979b3b4c81d6e98dbef6f58e0c0cfd15c014b58da8",
+  "notes": "نسخه‌ی ۱.۳.۰: بعد از اتصال Tor، هر بار به‌روزرسانی اپ رسمی Muse از مایکروسافت استور بررسی و اعلام می‌شود و فقط با تأیید کاربر نصب می‌شود (دانلود استور از Tor رد نمی‌شود). آپدیت خودکار لانچر از ریپوی پابلیک sabkhone/releases، بدون توکن؛ هش SHA-256 قبل از نصب بررسی می‌شود."
 }
