@@ -1,6 +1,6 @@
 {
-  "version": "1.3.0",
-  "downloadUrl": "https://github.com/sabkhone/releases/releases/download/muse-chrome-v1.3.0/MuseChrome-1.3.0-win32-x64.zip",
-  "sha256": "cd8e74058a2e8769501023de3524b6013e8143cacb72de38db77dce486daf6d7",
-  "notes": "بستن نمونه‌ی قبلی هنگام شروع، گزینه‌ی «به‌روزرسانی» در منوی تری، و دکمه‌های بازگشت/جلو در نوار وضعیت. داده‌ها و لاگین حفظ می‌شوند."
+  "version": "1.4.0",
+  "downloadUrl": "https://github.com/sabkhone/releases/releases/download/muse-chrome-v1.4.0/MuseChrome-1.4.0-win32-x64.zip",
+  "sha256": "1fe41deb9cf3ceb02f7f39303083ea9bab11e9fff81ef147019f3d0861c019c2",
+  "notes": "پرچم واقعی و نام فارسی کشور کنار آی‌پی واقعی و خروجی Tor، انتخاب کشور خروجی خودکار (بهترین عملکرد) یا دستی، و رفع حلقه‌ی پیام آپدیت و نصب. داده‌ها و لاگین حفظ می‌شوند."
 }
