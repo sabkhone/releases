@@ -1,6 +1,6 @@
 {
   "version": "1.1.0",
-  "downloadUrl": "https://drive.google.com/uc?export=download&id=1ZaGBLoMFZHS9ZcNmLOnygwhLAlMqaXxX",
-  "sha256": "9a5c87399ce9da206b8771bbfaa568482e4cc2a869b71394c3dbcf7746186ca7",
-  "notes": "پنل سیستم محلی: مشخصات و دیسک‌ها، پردازش‌ها و سرویس‌ها، فایل‌ها و گزارش، برنامه‌ها، آفیس (Word/Excel)، کلیپ‌بورد، اسکرین‌شات و اقدامات سریع، استارت‌آپ و تسک‌ها، سرویس‌های لوکال‌هاست، راهنمای افزونه Muse در کروم و به‌روزرسانی خودکار."
+  "downloadUrl": "https://github.com/sabkhone/releases/releases/download/muse-chrome-v1.1.0/MuseChrome-win32-x64.zip",
+  "sha256": "ac7b8fa7af44c0f117e3dff63294367f11182a512fe48efc63bd2ced663998b7",
+  "notes": "نسخه‌ی ۱٫۱٫۰ با موتور Tor رسمی داخل برنامه (Tor Expert Bundle 16.0.4)؛ دانلود از گیت‌هاب، بدون نیاز به ورود. پنل سیستم محلی و به‌روزرسانی خودکار با بررسی هش SHA-256."
 }
