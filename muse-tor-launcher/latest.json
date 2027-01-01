@@ -1,6 +1,6 @@
 {
-  "version": "1.13.0",
-  "downloadUrl": "https://github.com/sabkhone/releases/releases/download/muse-tor-launcher-v1.13.0/MuseTorLauncher-1.13.0.zip",
-  "sha256": "a08ec723087d8a2f06422ba01d00a42649385af1084e25d352910b22235a38a6",
-  "notes": "نسخه‌ی ۱٫۱۳٫۰: پروکسی سیستمی موقت (پیش‌فرض روشن) تا ترافیک Muse واقعاً از Tor رد شود؛ Tor پورت HTTP داخلی باز می‌کند و پروکسی ویندوز موقتاً روی آن می‌نشیند و هنگام قطع برمی‌گردد. پنل وضعیت پرچم پروکسی Muse و روشن بودن پروکسی سیستمی را نشان می‌دهد. موتور Tor رسمی 16.0.4 داخل زیپ است."
+  "version": "1.14.0",
+  "downloadUrl": "https://github.com/sabkhone/releases/releases/download/muse-tor-launcher-v1.14.0/MuseTorLauncher-1.14.0.zip",
+  "sha256": "91f6eac89cc23a972f355d08494544eafc1a0c93d2d9ac550ed03b0ee67b401f",
+  "notes": "نسخه‌ی ۱٫۱۴٫۰: دکمه‌ی «مدار تازه Tor» برای عوض کردن آی‌پی خروجی وقتی ورود Muse کامل نمی‌شود، گرم نگه داشتن مدارهای Tor و راهنمایی در گزارش هنگام توقف ترافیک. موتور Tor رسمی 16.0.4 داخل زیپ است."
 }
