@@ -1,6 +1,6 @@
 {
-  "version": "1.10.0",
-  "downloadUrl": "https://github.com/sabkhone/releases/releases/download/muse-tor-launcher-v1.10.0/MuseTorLauncher-1.10.0.zip",
-  "sha256": "449c4a3319d2b957c76c4cf9c54d514776a9d9fc252a679d464c99194bb3a7fd",
-  "notes": "نسخه‌ی ۱٫۱۰٫۰: اصلاح فایل استاپ — بستن همه‌ی نمونه‌های لانچر گرافیکی و کنسولی از هر پوشه و نسخه، درخت پردازش Tor و lyrebird، Tor باقی‌مانده از پوشه‌های لانچر، حذف فایل وضعیت، برگرداندن متغیر پروکسی WebView2 و گزارش فارسی با PID. موتور Tor رسمی 16.0.4 داخل زیپ است."
+  "version": "1.11.0",
+  "downloadUrl": "https://github.com/sabkhone/releases/releases/download/muse-tor-launcher-v1.11.0/MuseTorLauncher-1.11.0.zip",
+  "sha256": "ae9af452ddd84988a000bbb74d6215a123c692434566ad4c4966aa98b7f9b0b4",
+  "notes": "نسخه‌ی ۱٫۱۱٫۰: پنل زنده‌ی «وضعیت Muse و ترافیک» پایین پنجره، بالای گزارش اتصال — Muse باز/بسته و وصل بودنش به سرور از راه Tor یا مستقیم (با هشدار دور زدن Tor)، مقصد اتصال‌ها، سرعت و مجموع ترافیک Tor و آخرین رد و بدل داده؛ همین وضعیت با ساعت در گزارش اتصال هم ثبت می‌شود (هنگام تغییر و هر ۳۰ ثانیه). موتور Tor رسمی 16.0.4 داخل زیپ است."
 }
